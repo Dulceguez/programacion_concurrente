@@ -10,7 +10,7 @@
         Caso 5: P3 --> P1 --> P2
                 x = 2
 
-    a) En algun caso el valor de x al terminar el programa es 56 ✔️
+    a) En algun caso el valor de x al terminar el programa es 56
 
 2.  Precondiciones:
     * Tener una variable contador para contar las veces que
