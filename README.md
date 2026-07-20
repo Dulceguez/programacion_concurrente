@@ -1,10 +1,10 @@
-# 📘 Programación Concurrente
+# Programación Concurrente
 
 Repositorio correspondiente a la materia **Programación Concurrente**, donde se estudian los conceptos fundamentales de la ejecución simultánea de procesos en sistemas de software y su aplicación en arquitecturas multiprocesador.
 
 ---
 
-## 🎯 Objetivos de la materia
+## Objetivos de la materia
 
 - Comprender los fundamentos de la programación concurrente.
 - Analizar mecanismos de sincronización y comunicación entre procesos.
@@ -14,7 +14,7 @@ Repositorio correspondiente a la materia **Programación Concurrente**, donde se
 
 ---
 
-## 🧠 Contenidos principales
+## Contenidos principales
 
 - Especificación de ejecución concurrente  
 - Comunicación y sincronización de procesos  
@@ -25,7 +25,7 @@ Repositorio correspondiente a la materia **Programación Concurrente**, donde se
 
 ---
 
-## 🛠️ Competencias desarrolladas
+## Competencias desarrolladas
 
 - Resolución de problemas de concurrencia en software  
 - Diseño de sistemas concurrentes  
@@ -35,19 +35,19 @@ Repositorio correspondiente a la materia **Programación Concurrente**, donde se
 
 ---
 
-## 📌 Notas
+## Notas
 
 Este repositorio contiene trabajos prácticos, ejercicios y ejemplos desarrollados durante la cursada de la materia.
 
 ---
 
-# 📂 Estructura del repositorio
+# Estructura del repositorio
 
-Cada trabajo práctico está organizado siguiendo una **estructura común**, con el objetivo de mantener orden, facilitar el estudio y separar claramente teoría, práctica y resoluciones.
-
-TPX/
-├── Enunciados/
-├── Explicacion/
-├── Resoluciones/
+/
+├── Teorias/
+├── Tp1_Variables_Compartidas/
+├── Tp2_Semaforos/
+├── Tp3_Monitores/
+├── Tp4_Pasaje_De_Mensajes_Sincronicos_Y_Asincronicos
+├── Tp5_Rendezvous
 └── README.md
-
