@@ -1,6 +1,6 @@
-# 📘 TP - Monitores
+# TP - Monitores
 
-## 📌 Descripción
+## Descripción
 
 Este trabajo práctico aborda el concepto de **sincronización mediante monitores** en programación concurrente.
 
@@ -8,7 +8,7 @@ Un monitor es una construcción que permite encapsular datos compartidos y garan
 
 ---
 
-## 🎯 Objetivo
+## Objetivo
 
 - Comprender el funcionamiento de los monitores.
 - Aplicar sincronización entre procesos concurrentes.
@@ -17,7 +17,7 @@ Un monitor es una construcción que permite encapsular datos compartidos y garan
 
 ---
 
-## 🧠 Conceptos trabajados
+## Conceptos trabajados
 
 - Monitores como mecanismo de sincronización  
 - Exclusión mutua implícita  
@@ -28,13 +28,7 @@ Un monitor es una construcción que permite encapsular datos compartidos y garan
 
 ---
 
-## ⚠️ Estado del trabajo
-
-Este trabajo práctico se encuentra en desarrollo.
-
----
-
-## 🔔 Operaciones de sincronización
+## Operaciones de sincronización
 
 - `wait(condición)`: bloquea el proceso hasta que la condición sea verdadera  
 - `signal(condición)`: despierta a un proceso bloqueado en la condición  
