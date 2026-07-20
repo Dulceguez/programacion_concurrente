@@ -43,11 +43,11 @@ Este repositorio contiene trabajos prácticos, ejercicios y ejemplos desarrollad
 
 # Estructura del repositorio
 
-/
-├── Teorias/
-├── Tp1_Variables_Compartidas/
-├── Tp2_Semaforos/
-├── Tp3_Monitores/
-├── Tp4_Pasaje_De_Mensajes_Sincronicos_Y_Asincronicos
-├── Tp5_Rendezvous
-└── README.md
+/  
+├── Teorias/  
+├── Tp1_Variables_Compartidas/  
+├── Tp2_Semaforos/  
+├── Tp3_Monitores/  
+├── Tp4_Pasaje_De_Mensajes_Sincronicos_Y_Asincronicos/  
+├── Tp5_Rendezvous  
+└── README.md  
