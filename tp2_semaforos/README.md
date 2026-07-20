@@ -1,6 +1,6 @@
 # TP2 - Semáforos
 
-## 📌 Descripción
+## Descripción
 
 Este trabajo práctico aborda el concepto de **sincronización de procesos mediante semáforos** en programación concurrente.
 
@@ -8,7 +8,7 @@ Los semáforos son un mecanismo utilizado para controlar el acceso a recursos co
 
 ---
 
-## 🎯 Objetivo
+## Objetivo
 
 - Comprender el funcionamiento de los semáforos.
 - Aplicar mecanismos de sincronización en sistemas concurrentes.
@@ -17,22 +17,10 @@ Los semáforos son un mecanismo utilizado para controlar el acceso a recursos co
 
 ---
 
-## 🧠 Conceptos trabajados
+## Conceptos trabajados
 
 - Semáforos binarios y contadores  
 - Exclusión mutua  
 - Secciones críticas  
 - Sincronización de procesos  
 - Coordinación entre hilos  
-
----
-
-## ⚠️ Estado del trabajo
-
-Este trabajo práctico se encuentra **en desarrollo** y actualmente está subido de forma incompleta.
-
----
-
-## 👨‍💻 Autor
-
-Trabajo práctico correspondiente a la materia Programación Concurrente.
