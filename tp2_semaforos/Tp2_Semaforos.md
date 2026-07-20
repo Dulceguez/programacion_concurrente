@@ -166,4 +166,103 @@
             }
         }
 
-5.  
+5.  int contador = 0, fin[10] = ([10] 0), puntajes[10];
+     
+    sem mutex_contador = 1, barrera = 0, mutex_fin = 1, 
+    sem espera_alumnos[10] = ([10] 0);
+    sem mutex_puntajes = 1;
+    sem mutex_profesor = 0;
+
+    Process Alumno[id: 0..49] {
+        int i, puntaje;
+
+        Tarea tarea = elegir();
+        P(mutex_contador);
+        contador ++;
+        if (contador == 50) {
+            for i = 1..50 { V(barrera); }
+        }
+        V(mutex_contador);
+
+        P(barrera); // espero a que todos los alumnos elijan tarea
+
+        realizarTarea(tarea);
+
+        P(mutex_fin);
+        fin[tarea]++;
+        V(mutex_fin);
+
+        P(espera_alumnos[tarea]);
+
+        P(mutex_puntajes);
+        puntaje = puntajes[tarea];
+        V(mutex_puntajes);
+    }
+
+    Process Profesor {
+        int i, contador = 10;
+
+        for i = 1..10 {
+            P(mutex_profesor);
+
+        }
+    }
+
+6.  No es la solucion correcta porque puede producir una 
+    mala utilizacion de los recursos.
+    Un proceso puede adquirir el semáforo general (sem) y
+    luego quedar bloqueado al intentar adquirir el 
+    semáforo específico (alta o baja), impidiendo que 
+    otros procesos utilicen la base de datos aunque haya 
+    capacidad disponible.
+
+7.  
+    a.  sem impresora = 1;
+
+        Process Persona[id: 0..N-1] {
+            P(impresora);
+
+            Imprimir(documento);
+
+            V(impresora);
+        }
+    
+    b.  sem mutex = 1, espera[N] = ([N] 0);
+        cola C;
+        boolean libre = true;
+
+        Process Persona[id: 0..N-1] {
+            P(mutex);
+            if (libre) {
+                libre = false; 
+                V(mutex);
+            } else { 
+                push(C, id); 
+                V(mutex);
+                P(espera[id]);
+            }
+            
+            Imprimir(documento);
+            
+            P(mutex);
+            if (empty(C)) libre = true
+            else { pop(C, aux);
+                    V(espera[aux]); 
+                }
+            V(mutex);
+        }
+
+        c.  sem espera[N] = ([N] 0), impresora = 1;
+            cola C; 
+            int siguiente = 0;
+
+            Process Persona[id: 0..N-1]{
+                if (siguiente != id) {
+                    push(C, id);
+                    P(espera[id]);
+                } 
+
+                Imprimir(documento);
+
+                
+            }
