@@ -406,4 +406,138 @@
             Corralon.recibirComprobante(id, comprobante);
         }
 
-5.  
+5.  Monitor Grupos {
+        Cola colaLlegada, colaFin;
+        int cant = 0, grupos[50], notaGrupos[25];
+
+        cond llegaronTodos, espera[50], esperaGrupos[25];
+
+        Procedure llegada(id: in int) {
+            push(colaLlegada, id);
+            cant ++;
+
+            if (cant == 50) signal(llegaronTodos)
+        }
+
+        Procedure esperarAlumnos() {
+            wait(llegaronTodos);
+        }
+
+        Procedure asignarGrupo(grupo: in int) {
+            int idAux = pop(colaLlegada, id);
+            grupos[idAux] = grupo;
+            signal(espera[idAux]);
+        }
+
+        Procedure recibirGrupo(id: in int; grupo: out int) {
+            wait(espera[id]);
+            grupo = grupos[id];
+        }
+
+        Procedure termineTarea(grupo: in int; nota: out int) {
+            push(colaFin, (grupo));
+            wait(esperaGrupos[grupo]);
+            nota = notaGrupos[grupo];
+        }
+
+        Procedure corregir(grupo: out int) {
+            grupo = pop(colaFin);
+        }
+
+        Procedure asignarPuntaje(grupo: in int; nota: in int) {
+            notaGrupos[grupo] = nota;
+            signal_all(esperaGrupos[grupo]);
+        }
+    }
+
+    Process JTP {
+        int[50] contadorGrupos = ([25] 0), nota = 25;
+
+        Grupos.esperarAlumnos();
+
+        for i = 1..50 {
+            Grupos.asignarGrupo(AsignarNroGrupo());
+        }
+
+        for i = 1..50 {
+            Grupos.corregir(grupo);
+
+            contadorGrupos[grupo] ++;
+            if (contadorGrupos[grupo] == 2) {
+                Grupos.asignarPuntaje(grupo, nota);
+                nota --;
+            }
+        }
+    }
+
+    Process Alumno[id: 1..50] {
+        Grupos.llegada(id);
+        Grupos.recibirGrupo(id, grupo);
+
+        // hacer tarea
+
+        Grupos.termineTarea(grupo, nota);
+    }
+
+6.  Process Jugador[id: 1..20] {
+        int miEquipo = DarEquipo();
+        int cancha;
+
+        Equipo[miEquipo].llegue(cancha);
+        Cancha[cancha].llegada();
+    }
+
+    Process Partido {
+        Cancha.Iniciar();
+        delay (90minutos); //se juega el partido
+        Cancha.Terminar();
+    }
+
+    Monitor Equipo[id: 0..3] {
+        int cant = 0, numCancha;
+        cond espera;
+
+        Procedure llegue(cancha: out int) {
+            cant ++;
+
+            if (cant == 5) {
+                Gestion.darCancha(numCancha);
+                signal_all(espera);
+
+            } else {
+                wait(espera);
+            }
+            cancha = numCancha;
+        }
+          
+    }
+
+    Monitor Gestion {
+
+        Procedure darCancha(cancha: out int) {
+            int cant = 4;
+
+            if (cant > 2) cancha = 1
+            else cancha = 2;
+        }
+    }
+
+    Monitor Cancha[id: 0..1] {
+        int cant = 0;
+        cond espera, inicio;
+
+        Procedure llegada() {
+            cant ++;
+            if (cant == 10) signal(inicio);
+            wait(espera);
+        }
+
+        Procedure Iniciar() {
+            if (cant < 10) wait( inicio);
+        }
+
+        Procedure Terminar {
+            signal_all(espera);
+        }
+        
+    }
