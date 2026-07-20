@@ -1,6 +1,6 @@
 # TP1 - Variables Compartidas
 
-## 📌 Descripción
+## Descripción
 
 Este trabajo práctico aborda el concepto de **concurrencia mediante variables compartidas**, uno de los modelos básicos de comunicación entre procesos o hilos en programación concurrente.
 
@@ -8,7 +8,7 @@ Se estudian los problemas que surgen cuando múltiples procesos acceden y modifi
 
 ---
 
-## 🎯 Objetivo
+## Objetivo
 
 - Comprender el uso de variables compartidas en sistemas concurrentes.
 - Identificar problemas de sincronización y acceso concurrente.
@@ -17,7 +17,7 @@ Se estudian los problemas que surgen cuando múltiples procesos acceden y modifi
 
 ---
 
-## 🧠 Conceptos trabajados
+## Conceptos trabajados
 
 - Concurrencia en procesos/hilos  
 - Variables compartidas  
@@ -27,18 +27,12 @@ Se estudian los problemas que surgen cuando múltiples procesos acceden y modifi
 
 ---
 
-## ⚠️ Problemas abordados
+## Problemas abordados
 
 Cuando varios procesos acceden a una variable compartida sin control adecuado, pueden producirse resultados inconsistentes o incorrectos debido al acceso simultáneo.
 
 ---
 
-## 💡 Solución general
+## Solución general
 
 Se analiza la importancia de proteger las secciones críticas mediante mecanismos de sincronización para garantizar la consistencia de los datos compartidos.
-
----
-
-## 👨‍💻 Autor
-
-Trabajo práctico correspondiente a la materia Programación Concurrente.
