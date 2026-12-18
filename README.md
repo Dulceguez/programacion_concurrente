@@ -37,7 +37,7 @@ Repositorio correspondiente a la materia **Programación Concurrente**, donde se
 
 ## Notas
 
-Este repositorio contiene trabajos prácticos, ejercicios y ejemplos desarrollados durante la cursada de la materia.
+Este repositorio contiene trabajos prácticos, ejercicios, parciales de años anteriores y ejemplos desarrollados durante la cursada de la materia.
 
 ---
 
