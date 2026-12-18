@@ -44,11 +44,11 @@ Este repositorio contiene trabajos prácticos, ejercicios, parciales de años an
 # Estructura del repositorio
 
 /  
-├── Teorias/  
+├── parciales
+├── teorias 
 ├── Tp1_Variables_Compartidas/  
 ├── Tp2_Semaforos/  
 ├── Tp3_Monitores/  
 ├── Tp4_Pasaje_De_Mensajes_Sincronicos_Y_Asincronicos/  
 ├── Tp5_Rendezvous  
-├── Parciales
 └── README.md  
