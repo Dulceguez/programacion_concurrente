@@ -1,6 +1,6 @@
 # Programación Concurrente
 
-Repositorio correspondiente a la materia **Programación Concurrente**, donde se estudian los conceptos fundamentales de la ejecución simultánea de procesos en sistemas de software y su aplicación en arquitecturas multiprocesador.
+Repositorio de la materia **Programación Concurrente** de Lic. en Sistemas y APU de la UNLP, donde se estudian los conceptos de la ejecución simultánea de procesos en sistemas de software y su aplicación en arquitecturas multiprocesador.
 
 ---
 
@@ -14,7 +14,7 @@ Repositorio correspondiente a la materia **Programación Concurrente**, donde se
 
 ---
 
-## Contenidos principales
+## Contenidos
 
 - Especificación de ejecución concurrente  
 - Comunicación y sincronización de procesos  
@@ -50,4 +50,5 @@ Este repositorio contiene trabajos prácticos, ejercicios, parciales de años an
 ├── Tp3_Monitores/  
 ├── Tp4_Pasaje_De_Mensajes_Sincronicos_Y_Asincronicos/  
 ├── Tp5_Rendezvous  
+├── Parciales
 └── README.md  
